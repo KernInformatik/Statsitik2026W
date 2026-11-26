@@ -9,7 +9,7 @@ sd_coffee <- sd(coffe)
 h_coffee <-hist(coffe, xlim = c(0,10),ylim = c(0, 25))
 abline(v = mean_coffe, col = "red")
 abline(v=mean_coffe-sd_coffee, col = "blue")
-abline(v=mean_coffe+sd_coffe, col = "blue")
+abline(v=mean_coffe+sd_coffee, col = "blue")
 
 legend("topleft",
        legend = c("Mean", "Mean +- 1 SD"),
